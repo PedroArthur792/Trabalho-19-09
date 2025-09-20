@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+
+button {
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    background-color: rgb(21, 255, 0);
+    color: white;
+    border-radius: 20px;
+    border-color: rgb(0, 0, 0);
+}
+
+p{
+    margin: 30px;
+    font-size: 20px;
+}
+
+
